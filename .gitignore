@@ -1,0 +1,26 @@
+# Configuração local (segredos)
+.env
+.env.*
+!.env.example
+
+# Compilação
+*.class
+out/
+build/
+target/
+
+# Dependências baixadas (veja o README)
+lib/*.jar
+
+# Logs e bancos locais
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# IDEs e sistema
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
